@@ -1,0 +1,12 @@
+# Repo-level ignores
+# Ignore embedded Expo app folder (it's another git repo)
+frontend/expo-app/
+
+# Common ignores
+node_modules/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
